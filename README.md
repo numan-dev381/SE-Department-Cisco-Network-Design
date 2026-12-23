@@ -1,4 +1,3 @@
-![Cisco Network Design Banner](assets/banner.svg)
 # SE Department – Cisco Network Design
 
 ## Project Overview
